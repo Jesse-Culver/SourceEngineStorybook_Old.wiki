@@ -26,7 +26,7 @@ Here's what's different about this and normal HL2/SDK Base 2013 that most people
 
 * logic_entity_position, gets the position of an entity
 
-* logic_mirror_movement, mirrors movement to another entity. NOT the same as parenting
+* logic_mirror_movement, mirrors movement to another entity.
 
 * logic_skill, gets the players set difficulty. Make actual changes to your map based on difficulty!
 
