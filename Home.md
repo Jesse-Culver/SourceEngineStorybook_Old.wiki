@@ -4,6 +4,8 @@ Forked off the original release of MapBase, check out the new entities and entit
 
 Here's what's different about this and normal HL2/SDK Base 2013 that most people will want to know about:
 
+* Use of Slammin Source Map Tools
+
 * A lot more control over I/O on almost every single entity
 
 * game_metadata, Discord integration
